@@ -1,0 +1,16 @@
+{
+  "name": "수학 크로스워드 마스터",
+  "short_name": "수학마스터",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#dbeafe",
+  "theme_color": "#3b82f6",
+  "description": "드래그해서 푸는 재미있는 수학 퍼즐",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3750/3750014.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
